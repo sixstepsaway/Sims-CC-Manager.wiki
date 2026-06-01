@@ -19,5 +19,7 @@ I also have some thoughts and plans for the future involving cross-game compatib
 
 ### It takes a really long time to load?
 More packages will take longer to load. If you're like me and have hundreds of thousands of packages, it will take a long time. There are ways to mitigate this though!
+
 **Option A: **Disable Restrict CPU Usage. It'll go faster, but your PC will lag. A lot. So run it overnight, maybe.
+
 **Option B: **Use folders! Dump a bunch of packages in, go through them, decide what you want to keep, categorize them, and then convert the category to a folder. For example, you might want a "Maxis Match Clay Hair" folder, or you might want to merge hair meshes and recolors into a folder each. Packages inside these folders are not read, so loading goes a lot quicker.
